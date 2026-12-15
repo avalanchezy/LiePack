@@ -1,0 +1,14 @@
+{
+  "euroc_mav_20hz/lzma": "217/217",
+  "euroc_mav_20hz/lzma_reference": "217/217",
+  "euroc_mav_20hz/zstd": "217/217",
+  "kitti360/lzma": "452/452",
+  "kitti360/lzma_reference": "452/452",
+  "kitti360/zstd": "452/452",
+  "newer_college/lzma": "409/409",
+  "newer_college/lzma_reference": "409/409",
+  "newer_college/zstd": "409/409",
+  "total_blocks": 1078,
+  "total_poses": 136320,
+  "all_exact": true
+}
